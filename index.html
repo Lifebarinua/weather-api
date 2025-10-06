@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌤 Weather App</h1>
+
+    <!-- Weather form -->
+    <form id="weatherForm">
+      <input type="text" id="locationInput" placeholder="Enter a city..." required>
+      <button type="submit">Get Weather</button>
+    </form>
+
+    <!-- Loading indicator -->
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+      <p>Fetching weather...</p>
+    </div>
+
+    <!-- Where weather info will appear -->
+    <div id="weatherResult">
+      <h2 id="cityName"></h2>
+      <p><strong>🌡 Temperature:</strong> <span id="temp"></span>°C</p>
+      <p><strong>🤔 Feels Like:</strong> <span id="feelsLike"></span>°C</p>
+      <p><strong>💧 Humidity:</strong> <span id="humidity"></span>%</p>
+      <p><strong>🌍 Condition:</strong> <span id="condition"></span></p>
+      <img id="icon" alt="Weather icon">
+    </div>
+  </div>
+
+
+
+ <script src="./asyncawait.js"></script>
+  <!-- <script src="script.js"></script> -->
+</body>
+</html>
